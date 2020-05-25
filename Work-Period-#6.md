@@ -1,0 +1,1 @@
+This morning before handing in we both did some work on ensuring we were prepared to hand our project in. We checked that all of our javascript elements work, and function correctly within github pages. All of our elements were working other than one onclick element and a spelling error. We are ready to hand in our project!
